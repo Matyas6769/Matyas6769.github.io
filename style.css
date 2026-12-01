@@ -365,7 +365,14 @@
       .project-preview {
         display: block;
         width: 100%;
+        aspect-ratio: 1.62;
         height: auto;
+        object-fit: cover;
+      }
+
+      .algolab-preview {
+        object-fit: contain;
+        background: #111827;
       }
 
       .art-frame {
